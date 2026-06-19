@@ -1,0 +1,35 @@
+.layout{
+display: flex;
+justify-content: center;
+}
+
+.op{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.buttons{
+    display: flex;
+    gap: 10px;
+}
+
+.buttons button{
+    padding: 5px;
+    width: 50px;
+    border: none;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.buttons button:nth-child(1){
+    background-color: blue;
+    color: #fff;
+}
+
+.buttons button:nth-child(2){
+    background-color: red;
+    color: #fff;
+}

@@ -8,13 +8,16 @@ export const HookState03 = () => {
     <>
       <h4>useState - Exercicio 1</h4>
       <p>
-        O resultado de {valor} x {valor1} = {valor * valor1}
+       {valor}
       </p>
       <button onClick={() => setValor(() => valor - 1)}>- Valor1</button>
       <button onClick={() => setValor(() => valor + 1)}>+ Valor1</button>
-
+      <hr />
+      <p>{valor1}</p>
       <button onClick={() => setValor1(() => valor1 - 1)}>- Valor2</button>
       <button onClick={() => setValor1(() => valor1 + 1)}>+Valor2</button>
+      <hr />
+      <p>{valor} X {valor1} = {valor*valor1}</p>
     </>
   );
 };
