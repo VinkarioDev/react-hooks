@@ -1,11 +1,7 @@
-import { useState } from "react";
 import "./HookState04.css";
+import { HookState04a } from "./HookState04a";
 
 export const HookState04 = () => {
-  const [valor, setValor] = useState(0);
-  const [valor1, setValor1] = useState(0);
-  const [valor2, setValor2] = useState(0);
-
   return (
     <>
       <h4>useState - Exercicio 4</h4>
@@ -22,34 +18,9 @@ export const HookState04 = () => {
         </ul>
       </p>
       <hr />
-      <div className="layout">
-        <div className="op">
-          <p>{valor}</p>
-          <div className="buttons">
-            <button onClick={() => setValor(() => valor + 1)}>+1</button>
-            <button onClick={() => setValor(() => valor - 1)}>-1</button>
-          </div>
-        </div>
-
-        <hr />
-        <div className="op">
-          <p>{valor1}</p>
-          <div className="buttons">
-            <button onClick={() => setValor1(() => valor1 + 5)}>+5</button>
-            <button onClick={() => setValor1(() => valor1 - 5)}>-5</button>
-          </div>
-        </div>
-
-        <hr />
-        <div className="op">
-          <p>{valor2}</p>
-          <div className="buttons">
-            <button onClick={() => setValor2(() => valor2 + 10)}>+10</button>
-            <button onClick={() => setValor2(() => valor2 - 10)}>-10</button>
-          </div>
-        </div>
-      </div>
-      <hr />
+      <HookState04a  unidade={1} valorSoma={"+1"} valorSub={"-1"} />
+      <HookState04a  unidade={5} valorSoma={"+5"} valorSub={"-5"} />
+      <HookState04a  unidade={10} valorSoma={"+10"} valorSub={"-10"} />
     </>
   );
 };
