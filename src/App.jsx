@@ -1,9 +1,10 @@
-// import { HookState01 } from "./components/HookState01";
-// import { HookState02 } from "./components/HookState02";
+//import { HookState01 } from "./components/HookState01";
+//import { HookState02 } from "./components/HookState02";
 //import { HookState03 } from "./components/HookState03";
 //import { HookState04 } from "./components/HookState04";
+//import { HookState05 } from "./components/HookState05";
 
-import { HookState05 } from "./components/HookState05";
+import { HookState06 } from "./components/HookState06";
 
 export const App = () => {
   return (
@@ -13,7 +14,8 @@ export const App = () => {
       {/* <HookState02/> */}
       {/* <HookState03/> */}
       {/* <HookState04/> */}
-      <HookState05/>
+      {/* <HookState05/> */}
+      <HookState06/>
     </>
   );
 };
