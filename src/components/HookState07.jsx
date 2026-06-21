@@ -3,10 +3,11 @@ import { HookState07a } from "./HookState07a";
 
 export const HookState07 = () => {
   const [valor, setValor] = useState([10, 100, 1000]);
-  function atualizaValor(index, unidade) {
-    const newArray = [...valor];
-    newArray[index] += unidade;
-    setValor(newArray);
+
+  function atualizaValor(index,unidade){
+    const tmp = [...valor]
+    tmp[index] += unidade 
+    setValor(tmp)
   }
 
   return (
