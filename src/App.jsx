@@ -5,21 +5,26 @@
 //import { HookState05 } from "./components/HookState05";
 //import { HookState06 } from "./components/HookState06";
 //import { HookState07 } from "./components/HookState07";
+//import { Hookstate08 } from "./components/HookState08";
 
-import { Hookstate08 } from "./components/HookState08";
+import { HookState09 } from "./HookState09";
 
 export const App = () => {
   return (
     <>
-      <h1>REACT HOOKS</h1>
-      {/* <HookState01/> */}
-      {/* <HookState02/> */}
-      {/* <HookState03/> */}
-      {/* <HookState04/> */}
-      {/* <HookState05/> */}
-      {/* <HookState06/> */}
-      {/* <HookState07/> */}
-      <Hookstate08/>
+      <div style={{textAlign:'center'}}>
+        <h1>REACT HOOKS</h1>
+        {/* <HookState01/> */}
+        {/* <HookState02/> */}
+        {/* <HookState03/> */}
+        {/* <HookState04/> */}
+        {/* <HookState05/> */}
+        {/* <HookState06/> */}
+        {/* <HookState07/> */}
+        {/* <Hookstate08/> */}
+        <HookState09 />
+      </div>
+
     </>
   );
 };
