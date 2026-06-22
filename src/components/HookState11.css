@@ -1,0 +1,43 @@
+.paragrafo {
+  padding: 10px;
+  height: 30px;
+}
+
+.classUm {
+  background-color: black;
+  color: #fff;
+}
+
+.classDois {
+  background-color: gold;
+  color: #000;
+}
+
+button {
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 3px;
+}
+
+.buttonBlack{
+  background-color: #fff;
+  border: 1px solid black;
+}
+
+.buttonBlack:hover {
+  background-color: #000;
+  color: #fff;
+  transition: 300ms ease-in-out all;
+}
+
+.buttonGold{
+    background-color: #fff;
+    border: 1px solid gold;
+}
+
+
+.buttonGold:hover {
+  background-color:gold;
+  color: #000;
+  transition: 300ms ease-in-out all;
+}
