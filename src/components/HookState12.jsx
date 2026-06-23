@@ -1,9 +1,10 @@
 import { useState } from "react"
+import { HookStateA } from "./HookState12a"
+import { HookStateB } from "./HookState12b"
 
 export const HookState12 = () => {
-    const [component,setComponent] = useState(false)
-    const render = component? <p>Componente A</p> : <p>Componente B</p>
-    const textButton = component? "Renderiza B" : "Renderiza A"
+    const [component, setComponent] = useState(false)
+    const textButton = component ? "Renderiza B" : "Renderiza A"
     return (
         <>
             <h3>Renderização Condicional</h3>
@@ -12,8 +13,12 @@ export const HookState12 = () => {
                 <li>A apresentação do componente A ou B deve ser controlada pelo click de um botão.</li>
             </ul>
             <hr />
-            <p>{render}</p>
-            <button onClick={()=>setComponent(!component)}>{textButton}</button>
+            <button onClick={() => setComponent(!component)}>{textButton}</button>
+            {
+                component ? <HookStateA/> : <HookStateB/>
+
+            }
+            <p>{component}</p>
         </>
     )
 }
