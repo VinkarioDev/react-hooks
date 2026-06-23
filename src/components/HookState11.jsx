@@ -2,11 +2,12 @@ import { useState } from "react"
 import "./HookState11.css"
 export const HookState11 = () => {
     const [theme, setTheme] = useState(false)
-    const textBtn =  theme?"Tema Gold" : "Tema Black"
+    const textBtn = theme ? "Tema Gold" : "Tema Black"
 
 
     return (
         <>
+            <h3>Change CSS Class</h3>
             <hr />
             <ul style={{ listStyle: 'none', textAlign: 'left' }}>
                 <li>Temos um botão e um parágrafo</li>
@@ -18,8 +19,9 @@ export const HookState11 = () => {
             </ul>
             <hr />
 
-            <p className={theme? "classUm": "classDois"}>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aspernatur, saepe?</p>
-        <button className={theme? "buttonBlack" : "buttonGold"} onClick={() => setTheme(!theme)}>{textBtn}</button>
+            <p className={theme ? "classUm" : "classDois"}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero mollitia maxime illo, aspernatur voluptate non, quasi unde error ratione, et doloribus corporis nulla dolore nemo nesciunt totam ex? Quas, corporis.</p>
+            
+            <button className={`"paragrafo"${theme ? "buttonBlack" : "buttonGold"}`} onClick={() => setTheme(!theme)}>{textBtn}</button>
         </>
     )
 }
