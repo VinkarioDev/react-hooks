@@ -1,6 +1,6 @@
 import { useState } from "react"
 
-export const Hookstate08 = () => {
+export const HookState08 = () => {
 
     const [cliente, setCliente] = useState({
         nome: "",

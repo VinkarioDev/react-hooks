@@ -1,6 +1,6 @@
 import { useRef } from "react"
 
-export const HookState16 = () => {
+export const UseRef16 = () => {
     const valor = useRef(10)
     function adicionar() {
         valor.current += 1
@@ -8,7 +8,7 @@ export const HookState16 = () => {
     }
     return (
         <>
-            <p> valor:{valor.current }</p>
+            <p> valor:{valor }</p>
             <button onClick={adicionar}>Incremento</button>
 
         </>
