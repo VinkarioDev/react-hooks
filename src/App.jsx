@@ -15,7 +15,8 @@
 // import { HookState15 } from "./components/HookState15";
 // import { HookState16 } from "./components/HookState16";
 
-import { UseEffect } from "./components/UseEffect17";
+import { UseEffect18 } from "./components/UseEffect18";
+
 
 export const App = () => {
   return (
@@ -38,7 +39,8 @@ export const App = () => {
         <HookState14/> */}
         {/* <HookState15/>
         <HookState16/> */}
-        <UseEffect/>
+        <UseEffect18/>
+       
       </div>
 
     </>
